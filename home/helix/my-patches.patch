@@ -1,7 +1,7 @@
 From 09b9aa2e5fa8786a0c29e97c906279d00a1b883c Mon Sep 17 00:00:00 2001
 From: Taylor Plewe <tplewe@outlook.com>
 Date: Sat, 15 Nov 2025 13:49:57 -0700
-Subject: [PATCH 01/15] ensure cursor is within view after jumping to position
+Subject: [PATCH 01/16] ensure cursor is within view after jumping to position
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -31,13 +31,13 @@ index e3e79f27c..1f73b47b2 100644
 
 base-commit: 1a3fdfda6dfdda4567af6093a6249bb2bb422fc6
 -- 
-2.55.0
+2.56.0
 
 
 From 48b69871d5fac7feb272c247e796fd20be99ed75 Mon Sep 17 00:00:00 2001
 From: "Alexis (Poliorcetics) Bourget" <ab_contribs@poliorcetiq.eu>
 Date: Mon, 20 Jul 2026 15:01:23 +0200
-Subject: [PATCH 02/15] fix: lsp: clear document diagnostics when refreshing
+Subject: [PATCH 02/16] fix: lsp: clear document diagnostics when refreshing
  language servers for a document
 
 Signed-off-by: Awiteb <a@4rs.nl>
@@ -63,13 +63,13 @@ index 2570b4cf5..0ab12dbaa 100644
      }
  
 -- 
-2.55.0
+2.56.0
 
 
 From a137c01499f18765dd38da37f0e50dbb51bf8216 Mon Sep 17 00:00:00 2001
 From: abusalah0 <109g83@gmail.com>
 Date: Sat, 7 Nov 2026 01:16:04 +0300
-Subject: [PATCH 03/15] fix(core): prevent selection underflow after prior
+Subject: [PATCH 03/16] fix(core): prevent selection underflow after prior
  deletion
 
 Signed-off-by: Awiteb <a@4rs.nl>
@@ -117,13 +117,13 @@ index 2a51a5c90..ea52b4e3b 100644
 +    }
  }
 -- 
-2.55.0
+2.56.0
 
 
 From 00af9b04fcedf5546b02da0b02ba6c3775921f7a Mon Sep 17 00:00:00 2001
 From: feafel <feafel@example.com>
 Date: Thu, 5 Nov 2026 04:13:13 +0700
-Subject: [PATCH 04/15] transaction: sort deletions before merging
+Subject: [PATCH 04/16] transaction: sort deletions before merging
 
 Transaction::delete merges overlapping ranges while walking them, but it
 only prevented ranges whose end was before the previous range's end from
@@ -177,13 +177,13 @@ index ea52b4e3b..21e792b2f 100644
      fn composition() {
          use Operation::*;
 -- 
-2.55.0
+2.56.0
 
 
 From 7ccd3964a593dc2ac790c874be928d0568de0252 Mon Sep 17 00:00:00 2001
 From: Santhi Prakash <b.santhiprakash@gmail.com>
 Date: Thu, 5 Nov 2026 05:53:26 +0000
-Subject: [PATCH 05/15] fix(transaction): count kept ranges for the new primary
+Subject: [PATCH 05/16] fix(transaction): count kept ranges for the new primary
  index
 
 - Problem: `change_by_selection_ignore_overlapping` set the new primary
@@ -255,13 +255,13 @@ index 21e792b2f..c281a0082 100644
 +    }
  }
 -- 
-2.55.0
+2.56.0
 
 
 From 1ff2c4fba896302be96d1bfadd01cd121fd31fc0 Mon Sep 17 00:00:00 2001
 From: Walter <wtsiamruk@gmail.com>
 Date: Sat, 24 Oct 2026 20:12:33 -0400
-Subject: [PATCH 06/15] Add configurable labels for keymap commands and
+Subject: [PATCH 06/16] Add configurable labels for keymap commands and
  sub-menus
 
 A keymap entry can now be a table with a `label` and a `command`
@@ -467,13 +467,13 @@ index 9a69f4e9c..c533a8b75 100644
  
      (
 -- 
-2.55.0
+2.56.0
 
 
 From 900d3031425414b11dd42dddafe0952fd184b2d8 Mon Sep 17 00:00:00 2001
 From: Erasin <erasinoo@gmail.com>
 Date: Sat, 31 May 2025 19:03:50 +0800
-Subject: [PATCH 07/15] feat: statusline element style
+Subject: [PATCH 07/16] feat: statusline element style
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -634,13 +634,13 @@ index 0ab12dbaa..56a59d092 100644
  // to be fast. Therefore we avoid a hashmap and use an enum indexed array.
  #[derive(Debug, Clone, PartialEq, Eq)]
 -- 
-2.55.0
+2.56.0
 
 
 From 634950fbe2b415897adf9d40cb50c702565d749c Mon Sep 17 00:00:00 2001
 From: Rolo <RoloEdits@gmail.com>
 Date: Wed, 18 Nov 2026 00:21:50 +0000
-Subject: [PATCH 08/15] feat: add breadcrumb plumbing
+Subject: [PATCH 08/16] feat: add breadcrumb plumbing
 
 - feat: add breadcrumb UI element
 - test: lower iterations in `write_concurrent`
@@ -1576,13 +1576,13 @@ index af0e243d4..80e44dc8c 100644
              .saturating_sub(1)
      }
 -- 
-2.55.0
+2.56.0
 
 
 From 96b154df06d32378a6bc5736b2ca0b5b5559d959 Mon Sep 17 00:00:00 2001
 From: Axlefublr <axlefublr.ls@gmail.com>
 Date: Tue, 17 Nov 2026 22:42:11 +0000
-Subject: [PATCH 09/15] breadcrumb: disable breadcrumb for scratch buffers
+Subject: [PATCH 09/16] breadcrumb: disable breadcrumb for scratch buffers
 
 Address review comments from Axlefublr:
 - https://github.com/helix-editor/helix/pull/15573#issuecomment-5494048974
@@ -1655,13 +1655,13 @@ index 80e44dc8c..f46323538 100644
  
      pub fn offset_coords_to_in_view(
 -- 
-2.55.0
+2.56.0
 
 
 From b7807ea2e7beb4df397b26345270aedfd39ae04e Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 00:15:08 +0000
-Subject: [PATCH 10/15] breadcrumb: custom separator
+Subject: [PATCH 10/16] breadcrumb: custom separator
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -1703,13 +1703,13 @@ index 5f1638ff0..1e93863db 100644
  
  #[derive(Debug, Default, PartialEq, Eq, PartialOrd, Ord, Deserialize, Serialize, Clone, Copy)]
 -- 
-2.55.0
+2.56.0
 
 
 From cf13065cac0041911eaeac53475ad4ebbf28f114 Mon Sep 17 00:00:00 2001
 From: Rolo <RoloEdits@gmail.com>
 Date: Wed, 18 Nov 2026 13:37:14 +0000
-Subject: [PATCH 11/15] feat!: add support for basic icons
+Subject: [PATCH 11/16] feat!: add support for basic icons
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
@@ -6633,13 +6633,13 @@ index ab3ec32fc..a238a5fed 100644
  pub mod input;
  pub mod keyboard;
 -- 
-2.55.0
+2.56.0
 
 
 From d522c5339287af5297a6977b3ce43f66c81b7c2d Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 19:50:51 +0000
-Subject: [PATCH 12/15] feat: add icons to breadcrumb navigation bar
+Subject: [PATCH 12/16] feat: add icons to breadcrumb navigation bar
 
 Based-on: https://github.com/RoloEdits/helix/commit/fbf1e42689d53fd42e789461dcd063516b05ec27
 Co-authored-by: Rolo <RoloEdits@gmail.com>
@@ -6753,13 +6753,13 @@ index 323cb2eeb..a84a612df 100644
  
      #[inline]
 -- 
-2.55.0
+2.56.0
 
 
 From d3a95f0c26af196bb9dd2101a3209e5b41aa563c Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 21:09:43 +0000
-Subject: [PATCH 13/15] bufferline: fix padding
+Subject: [PATCH 13/16] bufferline: fix padding
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -6860,13 +6860,13 @@ index a84a612df..dab4dc4ea 100644
      #[must_use]
      pub const fn with_no_padding(self) -> Self {
 -- 
-2.55.0
+2.56.0
 
 
 From 73560ea169a78e3692e3064b7ca273ad52345a43 Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Thu, 19 Nov 2026 10:46:57 +0000
-Subject: [PATCH 14/15] feat: style icons and kinds in completion menu
+Subject: [PATCH 14/16] feat: style icons and kinds in completion menu
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -7171,13 +7171,13 @@ index dab4dc4ea..9e8356420 100644
      is_user_overridden: bool,
  }
 -- 
-2.55.0
+2.56.0
 
 
 From 30aaf03c3edbac0772c95ba8fbafda54cee8eae7 Mon Sep 17 00:00:00 2001
 From: "Alexis (Poliorcetics) Bourget" <ab_contribs@poliorcetiq.eu>
 Date: Mon, 20 Jul 2026 16:12:49 +0200
-Subject: [PATCH 15/15] fix: lsp: correctly clear workspace diagnostics on
+Subject: [PATCH 15/16] fix: lsp: correctly clear workspace diagnostics on
  LSP(s) stop or restart
 
 Before this commit, using `:lsp-stop` or `:lsp-start` would not clear
@@ -7462,5 +7462,70 @@ index 919cbac8c..d6adc26fc 100644
  
          Ok(())
 -- 
-2.55.0
+2.56.0
+
+
+From 903f82afdff8ebd61140982993f68d1aae986d15 Mon Sep 17 00:00:00 2001
+From: Awiteb <a@4rs.nl>
+Date: Sat, 21 Nov 2026 22:55:53 +0000
+Subject: [PATCH 16/16] table: fix table cell style bleeding into padding
+
+Apply cell style to content instead of the whole cell area so modifiers
+like `CROSSED_OUT` don't extend past the content width. Requires taking
+cells by mutable reference.
+
+Signed-off-by: Awiteb <a@4rs.nl>
+---
+ helix-tui/src/widgets/table.rs | 15 ++++++++++-----
+ 1 file changed, 10 insertions(+), 5 deletions(-)
+
+diff --git a/helix-tui/src/widgets/table.rs b/helix-tui/src/widgets/table.rs
+index f8b733e2f..18a3040aa 100644
+--- a/helix-tui/src/widgets/table.rs
++++ b/helix-tui/src/widgets/table.rs
+@@ -389,7 +389,7 @@ pub fn render_table(
+         let mut rows_height = table_area.height;
+ 
+         // Draw header
+-        if let Some(ref header) = self.header {
++        if let Some(ref mut header) = self.header {
+             let max_header_height = table_area.height.min(header.total_height());
+             buf.set_style(
+                 Rect {
+@@ -404,7 +404,7 @@ pub fn render_table(
+             if has_selection {
+                 col += (highlight_symbol.width() as u16).min(table_area.width);
+             }
+-            for (width, cell) in columns_widths.iter().zip(header.cells.iter()) {
++            for (width, cell) in columns_widths.iter().zip(header.cells.iter_mut()) {
+                 render_cell(
+                     buf,
+                     cell,
+@@ -464,7 +464,7 @@ pub fn render_table(
+                 }
+             }
+             let mut col = table_row_start_col;
+-            for (width, cell) in columns_widths.iter().zip(table_row.cells.iter()) {
++            for (width, cell) in columns_widths.iter().zip(table_row.cells.iter_mut()) {
+                 render_cell(
+                     buf,
+                     cell,
+@@ -482,8 +482,13 @@ pub fn render_table(
+     }
+ }
+ 
+-fn render_cell(buf: &mut Buffer, cell: &Cell, area: Rect, truncate: bool) {
+-    buf.set_style(area, cell.style);
++fn render_cell(buf: &mut Buffer, cell: &mut Cell, area: Rect, truncate: bool) {
++    // The cell width may exceed its content width, so only the content portion
++    // should receive the cell's style. Without this, modifiers like
++    // `CROSSED_OUT` would apply to the whole cell rather than just the content,
++    // which is incorrect for the deprecated style.
++    cell.content.patch_style(cell.style);
++
+     for (i, spans) in cell.content.lines.iter().enumerate() {
+         if i as u16 >= area.height {
+             break;
+-- 
+2.56.0
 
