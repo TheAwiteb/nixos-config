@@ -4,6 +4,10 @@
     inherits = "catppuccin_mocha";
 
     "warning" = "yellow";
+    "variable.parameter" = {
+      fg = "pink";
+      modifiers = [ "italic" ];
+    };
 
     # Virtual whitespace rendered as a dark gray block
     "ui.virtual.whitespace" = "whitespace-bg";
