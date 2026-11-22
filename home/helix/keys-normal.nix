@@ -46,7 +46,7 @@
 
     # Custom commands
     space.space = {
-      label = "External tools";
+      label = "Commands have no place in space";
       y = {
         label = "Open Yazi file manager";
         command = [
@@ -64,6 +64,16 @@
           ":buffer-close!"
           ":redraw"
           ":reload-all"
+        ];
+      };
+
+      d = {
+        label = "Toggle inline diagnostics";
+        command = [
+          ":toggle inline-diagnostics.cursor-line hint disable"
+          ":toggle end-of-line-diagnostics hint disable"
+          ":toggle inline-diagnostics.max-diagnostics 10 0"
+          ":echo inline diagnostics toggled"
         ];
       };
     };
