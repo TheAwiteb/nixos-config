@@ -1,7 +1,7 @@
 From 09b9aa2e5fa8786a0c29e97c906279d00a1b883c Mon Sep 17 00:00:00 2001
 From: Taylor Plewe <tplewe@outlook.com>
 Date: Sat, 15 Nov 2025 13:49:57 -0700
-Subject: [PATCH 01/18] ensure cursor is within view after jumping to position
+Subject: [PATCH 01/20] ensure cursor is within view after jumping to position
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -37,7 +37,7 @@ base-commit: 1a3fdfda6dfdda4567af6093a6249bb2bb422fc6
 From 48b69871d5fac7feb272c247e796fd20be99ed75 Mon Sep 17 00:00:00 2001
 From: "Alexis (Poliorcetics) Bourget" <ab_contribs@poliorcetiq.eu>
 Date: Mon, 20 Jul 2026 15:01:23 +0200
-Subject: [PATCH 02/18] fix: lsp: clear document diagnostics when refreshing
+Subject: [PATCH 02/20] fix: lsp: clear document diagnostics when refreshing
  language servers for a document
 
 Signed-off-by: Awiteb <a@4rs.nl>
@@ -69,7 +69,7 @@ index 2570b4cf5..0ab12dbaa 100644
 From a137c01499f18765dd38da37f0e50dbb51bf8216 Mon Sep 17 00:00:00 2001
 From: abusalah0 <109g83@gmail.com>
 Date: Sat, 7 Nov 2026 01:16:04 +0300
-Subject: [PATCH 03/18] fix(core): prevent selection underflow after prior
+Subject: [PATCH 03/20] fix(core): prevent selection underflow after prior
  deletion
 
 Signed-off-by: Awiteb <a@4rs.nl>
@@ -123,7 +123,7 @@ index 2a51a5c90..ea52b4e3b 100644
 From 00af9b04fcedf5546b02da0b02ba6c3775921f7a Mon Sep 17 00:00:00 2001
 From: feafel <feafel@example.com>
 Date: Thu, 5 Nov 2026 04:13:13 +0700
-Subject: [PATCH 04/18] transaction: sort deletions before merging
+Subject: [PATCH 04/20] transaction: sort deletions before merging
 
 Transaction::delete merges overlapping ranges while walking them, but it
 only prevented ranges whose end was before the previous range's end from
@@ -183,7 +183,7 @@ index ea52b4e3b..21e792b2f 100644
 From 7ccd3964a593dc2ac790c874be928d0568de0252 Mon Sep 17 00:00:00 2001
 From: Santhi Prakash <b.santhiprakash@gmail.com>
 Date: Thu, 5 Nov 2026 05:53:26 +0000
-Subject: [PATCH 05/18] fix(transaction): count kept ranges for the new primary
+Subject: [PATCH 05/20] fix(transaction): count kept ranges for the new primary
  index
 
 - Problem: `change_by_selection_ignore_overlapping` set the new primary
@@ -261,7 +261,7 @@ index 21e792b2f..c281a0082 100644
 From 1ff2c4fba896302be96d1bfadd01cd121fd31fc0 Mon Sep 17 00:00:00 2001
 From: Walter <wtsiamruk@gmail.com>
 Date: Sat, 24 Oct 2026 20:12:33 -0400
-Subject: [PATCH 06/18] Add configurable labels for keymap commands and
+Subject: [PATCH 06/20] Add configurable labels for keymap commands and
  sub-menus
 
 A keymap entry can now be a table with a `label` and a `command`
@@ -473,7 +473,7 @@ index 9a69f4e9c..c533a8b75 100644
 From 900d3031425414b11dd42dddafe0952fd184b2d8 Mon Sep 17 00:00:00 2001
 From: Erasin <erasinoo@gmail.com>
 Date: Sat, 31 May 2025 19:03:50 +0800
-Subject: [PATCH 07/18] feat: statusline element style
+Subject: [PATCH 07/20] feat: statusline element style
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -640,7 +640,7 @@ index 0ab12dbaa..56a59d092 100644
 From 634950fbe2b415897adf9d40cb50c702565d749c Mon Sep 17 00:00:00 2001
 From: Rolo <RoloEdits@gmail.com>
 Date: Wed, 18 Nov 2026 00:21:50 +0000
-Subject: [PATCH 08/18] feat: add breadcrumb plumbing
+Subject: [PATCH 08/20] feat: add breadcrumb plumbing
 
 - feat: add breadcrumb UI element
 - test: lower iterations in `write_concurrent`
@@ -1582,7 +1582,7 @@ index af0e243d4..80e44dc8c 100644
 From 96b154df06d32378a6bc5736b2ca0b5b5559d959 Mon Sep 17 00:00:00 2001
 From: Axlefublr <axlefublr.ls@gmail.com>
 Date: Tue, 17 Nov 2026 22:42:11 +0000
-Subject: [PATCH 09/18] breadcrumb: disable breadcrumb for scratch buffers
+Subject: [PATCH 09/20] breadcrumb: disable breadcrumb for scratch buffers
 
 Address review comments from Axlefublr:
 - https://github.com/helix-editor/helix/pull/15573#issuecomment-5494048974
@@ -1661,7 +1661,7 @@ index 80e44dc8c..f46323538 100644
 From b7807ea2e7beb4df397b26345270aedfd39ae04e Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 00:15:08 +0000
-Subject: [PATCH 10/18] breadcrumb: custom separator
+Subject: [PATCH 10/20] breadcrumb: custom separator
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -1709,7 +1709,7 @@ index 5f1638ff0..1e93863db 100644
 From cf13065cac0041911eaeac53475ad4ebbf28f114 Mon Sep 17 00:00:00 2001
 From: Rolo <RoloEdits@gmail.com>
 Date: Wed, 18 Nov 2026 13:37:14 +0000
-Subject: [PATCH 11/18] feat!: add support for basic icons
+Subject: [PATCH 11/20] feat!: add support for basic icons
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
@@ -6639,7 +6639,7 @@ index ab3ec32fc..a238a5fed 100644
 From d522c5339287af5297a6977b3ce43f66c81b7c2d Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 19:50:51 +0000
-Subject: [PATCH 12/18] feat: add icons to breadcrumb navigation bar
+Subject: [PATCH 12/20] feat: add icons to breadcrumb navigation bar
 
 Based-on: https://github.com/RoloEdits/helix/commit/fbf1e42689d53fd42e789461dcd063516b05ec27
 Co-authored-by: Rolo <RoloEdits@gmail.com>
@@ -6759,7 +6759,7 @@ index 323cb2eeb..a84a612df 100644
 From d3a95f0c26af196bb9dd2101a3209e5b41aa563c Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Wed, 18 Nov 2026 21:09:43 +0000
-Subject: [PATCH 13/18] bufferline: fix padding
+Subject: [PATCH 13/20] bufferline: fix padding
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -6866,7 +6866,7 @@ index a84a612df..dab4dc4ea 100644
 From 73560ea169a78e3692e3064b7ca273ad52345a43 Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Thu, 19 Nov 2026 10:46:57 +0000
-Subject: [PATCH 14/18] feat: style icons and kinds in completion menu
+Subject: [PATCH 14/20] feat: style icons and kinds in completion menu
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -7177,7 +7177,7 @@ index dab4dc4ea..9e8356420 100644
 From 30aaf03c3edbac0772c95ba8fbafda54cee8eae7 Mon Sep 17 00:00:00 2001
 From: "Alexis (Poliorcetics) Bourget" <ab_contribs@poliorcetiq.eu>
 Date: Mon, 20 Jul 2026 16:12:49 +0200
-Subject: [PATCH 15/18] fix: lsp: correctly clear workspace diagnostics on
+Subject: [PATCH 15/20] fix: lsp: correctly clear workspace diagnostics on
  LSP(s) stop or restart
 
 Before this commit, using `:lsp-stop` or `:lsp-start` would not clear
@@ -7468,7 +7468,7 @@ index 919cbac8c..d6adc26fc 100644
 From 903f82afdff8ebd61140982993f68d1aae986d15 Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Sat, 21 Nov 2026 22:55:53 +0000
-Subject: [PATCH 16/18] table: fix table cell style bleeding into padding
+Subject: [PATCH 16/20] table: fix table cell style bleeding into padding
 
 Apply cell style to content instead of the whole cell area so modifiers
 like `CROSSED_OUT` don't extend past the content width. Requires taking
@@ -7533,7 +7533,7 @@ index f8b733e2f..18a3040aa 100644
 From 87c5ec05a392455ec2b72becfac0c95813b81278 Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Sun, 22 Nov 2026 14:41:25 +0000
-Subject: [PATCH 17/18] fix(config_event): replace Update with UpdateKey
+Subject: [PATCH 17/20] fix(config_event): replace Update with UpdateKey
 
 Use UpdateKey instead of Update as a simple fix for #13187 until the
 more robust #15860 is merged. Both approaches update a single key rather
@@ -7674,7 +7674,7 @@ index 62295690e..b70aaac58 100644
 From 6b3267c5f45426858645eeb7864106329bdb22fb Mon Sep 17 00:00:00 2001
 From: Awiteb <a@4rs.nl>
 Date: Sun, 22 Nov 2026 16:47:39 +0000
-Subject: [PATCH 18/18] completion: icons support for files and folders
+Subject: [PATCH 18/20] completion: icons support for files and folders
 
 Signed-off-by: Awiteb <a@4rs.nl>
 ---
@@ -7760,6 +7760,380 @@ index 00907e36a..c0daca547 100644
              ])
          } else if let Some(color) = color {
              menu::Row::new([
+-- 
+2.56.0
+
+
+From 74fff12efa8f01702bbf417d2ed8aaa3798d5a8b Mon Sep 17 00:00:00 2001
+From: Awiteb <a@4rs.nl>
+Date: Mon, 23 Nov 2026 04:25:08 +0000
+Subject: [PATCH 19/20] feat(lsp_symbol_picker): style icons with symbol style
+
+Color the LSP symbol picker icons based on the theme's symbol style,
+reusing the same style as tree-sitter.
+
+Signed-off-by: Awiteb <a@4rs.nl>
+---
+ helix-term/src/commands/lsp.rs | 64 +++++++++++++++++++++-------------
+ helix-term/src/ui/picker.rs    |  1 -
+ 2 files changed, 39 insertions(+), 26 deletions(-)
+
+diff --git a/helix-term/src/commands/lsp.rs b/helix-term/src/commands/lsp.rs
+index a2bfa791b..5e0047508 100644
+--- a/helix-term/src/commands/lsp.rs
++++ b/helix-term/src/commands/lsp.rs
+@@ -3,7 +3,7 @@
+     block_on,
+     lsp::{
+         self, CodeAction, CodeActionKind, CodeActionOrCommand, CodeActionTriggerKind,
+-        DiagnosticSeverity, NumberOrString,
++        DiagnosticSeverity, NumberOrString, SymbolKind,
+     },
+     util::{diagnostic_to_lsp_diagnostic, lsp_range_to_range, range_to_lsp_range},
+     Client, LanguageServerId, OffsetEncoding,
+@@ -42,6 +42,7 @@
+     fmt::Display,
+     future::Future,
+     path::Path,
++    str::FromStr,
+     sync::Arc,
+ };
+ 
+@@ -401,22 +402,28 @@ fn nested_to_flat(
+                     "kind",
+                     |item: &SymbolInformationItem, theme: &Arc<Theme>| {
+                         let name = item.symbol.kind.as_str();
++                        let mut spans = Vec::new();
+                         let icons = ICONS.load();
+-
+-                        let mut line = Vec::new();
++                        let symbol_style = || {
++                            SymbolKind::from_str(name)
++                                .ok()
++                                .and_then(|k| k.style_name())
++                                .and_then(|n| theme.try_get(n))
++                        };
+ 
+                         if let Some(icon) = icons.kind().get(name) {
+-                            line.push(Span::styled(
+-                                icon.to_string(),
+-                                theme
+-                                    .try_get_exact(&stack_format!("icons.kind.{name}"))
+-                                    .unwrap_or_else(|| icon.style()),
+-                            ));
++                            let style = theme
++                                .try_get_exact(&stack_format!("icons.kind.{name}"))
++                                .or_else(symbol_style)
++                                .unwrap_or_else(|| icon.style());
++
++                            spans.push(Span::styled(icon.to_string(), style));
++                            spans.push(Span::styled(name, style));
++                        } else {
++                            spans.push(Span::raw(name))
+                         }
+ 
+-                        line.push(Span::raw(name));
+-
+-                        Cell::from(Spans::from(line))
++                        Cell::from(Spans::from(spans))
+                     },
+                 ),
+                 // Some symbols in the document symbol picker may have a URI that isn't
+@@ -429,7 +436,8 @@ fn nested_to_flat(
+                     item.symbol
+                         .container_name
+                         .as_deref()
+-                        .unwrap_or_default()
++                        .filter(|container| !container.is_empty())
++                        .unwrap_or("N/A")
+                         .into()
+                 }),
+             ];
+@@ -568,22 +576,27 @@ pub fn workspace_symbol_picker(cx: &mut Context) {
+             "kind",
+             |item: &SymbolInformationItem, theme: &Arc<Theme>| {
+                 let name = item.symbol.kind.as_str();
++                let mut spans = Vec::new();
+                 let icons = ICONS.load();
+-
+-                let mut line = Vec::new();
++                let symbol_style = || {
++                    SymbolKind::from_str(name)
++                        .ok()
++                        .and_then(|k| k.style_name())
++                        .and_then(|n| theme.try_get(n))
++                };
+ 
+                 if let Some(icon) = icons.kind().get(name) {
+-                    line.push(Span::styled(
+-                        icon.to_string(),
+-                        theme
+-                            .try_get_exact(&stack_format!("icons.kind.{name}"))
+-                            .unwrap_or_else(|| icon.style()),
+-                    ));
++                    let style = theme
++                        .try_get_exact(&stack_format!("icons.kind.{name}"))
++                        .or_else(symbol_style)
++                        .unwrap_or_else(|| icon.style());
++                    spans.push(Span::styled(icon.to_string(), style));
++                    spans.push(Span::styled(name, style));
++                } else {
++                    spans.push(Span::raw(name));
+                 }
+ 
+-                line.push(Span::raw(name));
+-
+-                Cell::from(Spans::from(line))
++                Cell::from(Spans::from(spans))
+             },
+         ),
+         ui::PickerColumn::new("name", |item: &SymbolInformationItem, _| {
+@@ -594,7 +607,8 @@ pub fn workspace_symbol_picker(cx: &mut Context) {
+             item.symbol
+                 .container_name
+                 .as_deref()
+-                .unwrap_or_default()
++                .filter(|container| !container.is_empty())
++                .unwrap_or("N/A")
+                 .into()
+         }),
+         ui::PickerColumn::new("path", |item: &SymbolInformationItem, _| {
+diff --git a/helix-term/src/ui/picker.rs b/helix-term/src/ui/picker.rs
+index 40b43b5a0..671edbeec 100644
+--- a/helix-term/src/ui/picker.rs
++++ b/helix-term/src/ui/picker.rs
+@@ -824,7 +824,6 @@ fn render_picker(&mut self, area: Rect, surface: &mut Surface, cx: &mut Context)
+         });
+ 
+         let mut table = Table::new(options)
+-            .style(text_style)
+             .highlight_style(selected)
+             .highlight_symbol(" > ")
+             .column_spacing(1)
+-- 
+2.56.0
+
+
+From 2522d5ee75ee5dcd6e2ca72bfe9041e2e8f9d46f Mon Sep 17 00:00:00 2001
+From: Awiteb <a@4rs.nl>
+Date: Mon, 23 Nov 2026 05:36:07 +0000
+Subject: [PATCH 20/20] feat(syntax_symbol_picker): support icons
+
+Display icons in the syntax symbol picker when available, matching the
+behavior of the LSP symbol picker.
+
+Signed-off-by: Awiteb <a@4rs.nl>
+---
+ helix-term/src/commands/syntax.rs | 116 +++++++++++++++++++++++-------
+ 1 file changed, 89 insertions(+), 27 deletions(-)
+
+diff --git a/helix-term/src/commands/syntax.rs b/helix-term/src/commands/syntax.rs
+index 2b6de6061..5f620055a 100644
+--- a/helix-term/src/commands/syntax.rs
++++ b/helix-term/src/commands/syntax.rs
+@@ -2,6 +2,7 @@
+     collections::HashSet,
+     iter,
+     path::{Path, PathBuf},
++    str::FromStr,
+     sync::Arc,
+ };
+ 
+@@ -13,16 +14,23 @@
+     syntax::{Loader, QueryMatchIterEvent},
+     Rope, RopeSlice, Selection, Syntax, Uri,
+ };
++use helix_lsp::lsp::SymbolKind;
+ use helix_stdx::{
+     path,
+     rope::{self, RopeSliceExt},
++    stack_format,
+ };
+ use helix_view::{
+     align_view,
+     document::{from_reader, SCRATCH_BUFFER_NAME},
+-    Align, Document, DocumentId, Editor,
++    icons::ICONS,
++    Align, Document, DocumentId, Editor, Theme,
+ };
+ use ignore::{DirEntry, WalkBuilder, WalkState};
++use tui::{
++    text::{Span, Spans},
++    widgets::Cell,
++};
+ 
+ use crate::{
+     filter_picker_entry,
+@@ -192,7 +200,31 @@ pub fn syntax_symbol_picker(cx: &mut Context) {
+     let tags = tags_iter(syntax, &loader, text, UriOrDocumentId::Id(doc.id()), None);
+ 
+     let columns = vec![
+-        PickerColumn::new("kind", |tag: &Tag, _| tag.kind.as_str().into()),
++        PickerColumn::new("kind", |tag: &Tag, theme: &Arc<Theme>| {
++            let kind = tag.kind.as_str();
++            let mut spans: Vec<Span> = Vec::with_capacity(2);
++            let icons = ICONS.load();
++
++            let symbol_style = || {
++                SymbolKind::from_str(kind)
++                    .ok()
++                    .and_then(|k| k.style_name())
++                    .and_then(|n| theme.try_get(n))
++            };
++
++            if let Some(icon) = icons.kind().get(kind) {
++                let style = theme
++                    .try_get_exact(&stack_format!("icons.kind.{kind}"))
++                    .or_else(symbol_style)
++                    .unwrap_or_else(|| icon.style());
++                spans.push(Span::styled(icon.to_string(), style));
++                spans.push(Span::styled(kind, style))
++            } else {
++                spans.push(Span::raw(kind))
++            }
++
++            Cell::from(Spans::from(spans))
++        }),
+         PickerColumn::new("name", |tag: &Tag, _| tag.name.as_str().into()),
+     ];
+ 
+@@ -200,7 +232,7 @@ pub fn syntax_symbol_picker(cx: &mut Context) {
+         columns,
+         1, // name
+         tags,
+-        (),
++        cx.editor.theme.clone(),
+         move |cx, tag, action| {
+             cx.editor.switch(doc_id, action);
+             let view = view_mut!(cx.editor);
+@@ -278,37 +310,67 @@ struct SearchState {
+     let reg = cx.register.unwrap_or('/');
+     cx.editor.registers.last_search_register = reg;
+     let columns = vec![
+-        PickerColumn::new("kind", |tag: &Tag, _| tag.kind.as_str().into()),
++        PickerColumn::new(
++            "kind",
++            |tag: &Tag, (_, theme): &(SearchState, Arc<Theme>)| {
++                let kind = tag.kind.as_str();
++                let mut spans: Vec<Span> = Vec::with_capacity(2);
++                let icons = ICONS.load();
++
++                let symbol_style = || {
++                    SymbolKind::from_str(kind)
++                        .ok()
++                        .and_then(|k| k.style_name())
++                        .and_then(|n| theme.try_get(n))
++                };
++
++                if let Some(icon) = icons.kind().get(kind) {
++                    let style = theme
++                        .try_get_exact(&stack_format!("icons.kind.{kind}"))
++                        .or_else(symbol_style)
++                        .unwrap_or_else(|| icon.style());
++                    spans.push(Span::styled(icon.to_string(), style));
++                    spans.push(Span::styled(kind, style))
++                } else {
++                    spans.push(Span::raw(kind))
++                }
++
++                Cell::from(Spans::from(spans))
++            },
++        ),
+         PickerColumn::new("name", |tag: &Tag, _| tag.name.as_str().into()).without_filtering(),
+-        PickerColumn::new("path", |tag: &Tag, state: &SearchState| {
+-            match &tag.doc {
+-                UriOrDocumentId::Uri(uri) => {
+-                    if let Some(path) = uri.as_path() {
+-                        let path = if let Ok(stripped) = path.strip_prefix(&state.search_root) {
+-                            stripped
++        PickerColumn::new(
++            "path",
++            |tag: &Tag, (state, _): &(SearchState, Arc<Theme>)| {
++                match &tag.doc {
++                    UriOrDocumentId::Uri(uri) => {
++                        if let Some(path) = uri.as_path() {
++                            let path = if let Ok(stripped) = path.strip_prefix(&state.search_root) {
++                                stripped
++                            } else {
++                                path
++                            };
++                            path.to_string_lossy().into()
+                         } else {
+-                            path
+-                        };
+-                        path.to_string_lossy().into()
+-                    } else {
+-                        uri.to_string().into()
++                            uri.to_string().into()
++                        }
+                     }
++                    // This picker only uses `Id` for scratch buffers for better display.
++                    UriOrDocumentId::Id(_) => SCRATCH_BUFFER_NAME.into(),
+                 }
+-                // This picker only uses `Id` for scratch buffers for better display.
+-                UriOrDocumentId::Id(_) => SCRATCH_BUFFER_NAME.into(),
+-            }
+-        }),
++            },
++        ),
+     ];
+ 
+     let get_tags = |query: &str,
+                     editor: &mut Editor,
+-                    state: Arc<SearchState>,
++                    data: Arc<(SearchState, Arc<Theme>)>,
+                     injector: &Injector<_, _>| {
+         if query.len() < 3 {
+             return async { Ok(()) }.boxed();
+         }
+         // Attempt to find the tag in any open documents.
+-        let pattern = match state.rope_regex_builder.build(query) {
++        let pattern = match data.0.rope_regex_builder.build(query) {
+             Ok(pattern) => pattern,
+             Err(err) => return async { Err(anyhow::anyhow!(err)) }.boxed(),
+         };
+@@ -326,11 +388,11 @@ struct SearchState {
+                 }
+             }
+         }
+-        if !state.search_root.exists() {
++        if !data.0.search_root.exists() {
+             return async { Err(anyhow::anyhow!("Current working directory does not exist")) }
+                 .boxed();
+         }
+-        let matcher = match state.regex_matcher_builder.build(query) {
++        let matcher = match data.0.regex_matcher_builder.build(query) {
+             Ok(matcher) => {
+                 // Clear any "Failed to compile regex" errors out of the statusline.
+                 editor.clear_status();
+@@ -355,15 +417,15 @@ struct SearchState {
+             .collect();
+ 
+         async move {
+-            let searcher = state.searcher_builder.build();
+-            state.walk_builder.build_parallel().run(|| {
++            let searcher = data.0.searcher_builder.build();
++            data.0.walk_builder.build_parallel().run(|| {
+                 let mut searcher = searcher.clone();
+                 let matcher = matcher.clone();
+                 let injector = injector.clone();
+                 let loader = loader.clone();
+                 let documents = &documents;
+                 let pattern = pattern.clone();
+-                let syntax_cache = &state.syntax_cache;
++                let syntax_cache = &data.0.syntax_cache;
+                 Box::new(move |entry: Result<DirEntry, ignore::Error>| -> WalkState {
+                     let entry = match entry {
+                         Ok(entry) => entry,
+@@ -427,7 +489,7 @@ struct SearchState {
+         columns,
+         1, // name
+         [],
+-        state,
++        (state, cx.editor.theme.clone()),
+         move |cx, tag, action| {
+             let doc_id = match &tag.doc {
+                 UriOrDocumentId::Id(id) => *id,
 -- 
 2.56.0
 
