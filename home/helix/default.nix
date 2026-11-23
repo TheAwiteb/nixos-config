@@ -68,38 +68,38 @@ in
   programs.helix.settings = {
     theme = "catppuccin_mocha_updated"; # Custom theme in ./themes/
 
-    icons = {
-      vcs.enable = true;
-      kind.enable = true;
-    };
-
-    icons.fs =
+    icons =
       let
         padding = left: right: { inherit left right; };
         icon = glyph: fg: padding: { inherit glyph fg padding; };
         todoSet = icon "" "#579ff2" (padding 0 2);
         tauriSet = icon "" "#ffc034" (padding 0 1);
-        viteSet = icon "" "#9a35ff" (padding 0 2);
-        notReactButSolidjs = icon "" "#129fee" (padding 0 2);
       in
       {
-        enable = true;
+        fs.enable = true;
+        vcs.enable = true;
+        kind.enable = true;
 
-        directory = {
+        kind = {
+          type = icon "" "#89b4fa" (padding 1 2);
+          macro = icon "" "#f9e2af" (padding 1 2);
+        };
+
+        fs.directory = {
           "src-tauri" = tauriSet;
         };
 
-        file.filename = {
+        fs.file.filename = {
           "TODO.md" = todoSet;
           "todo.md" = todoSet;
           "TODO" = todoSet;
           "todo" = todoSet;
           "tauri.conf.json" = tauriSet;
-          "vite.config.ts" = viteSet;
+          "vite.config.ts" = icon "" "#9a35ff" (padding 0 2);
         };
 
-        file.extension = {
-          tsx = notReactButSolidjs;
+        fs.file.extension = {
+          tsx = icon "" "#129fee" (padding 0 2);
         };
       };
 
