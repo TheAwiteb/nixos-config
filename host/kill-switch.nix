@@ -34,10 +34,28 @@ let
 
         # Allow traffic on VPN interfaces
         iifname {"tun*", "wg*"} accept
+
+        # Allow traffic from Docker containers (e.g. container to host services)
+        iifname {"docker0", "br-*"} accept
       }
 
       chain forward {
         type filter hook forward priority 0; policy drop;
+
+        # Drop invalid packets
+        ct state invalid drop
+
+        # Allow container to container traffic on Docker bridges
+        iifname {"docker0", "br-*"} oifname {"docker0", "br-*"} accept
+
+        # Accept established and related connections (Docker NAT replies)
+        ct state { established, related } accept
+
+        # Allow trusted LAN clients to reach published container ports (DNAT'd traffic)
+        ip saddr 192.168.1.0/24 oifname {"docker0", "br-*"} accept
+
+        # Allow container traffic out only over the VPN
+        iifname {"docker0", "br-*"} oifname {"tun*", "wg*"} accept
       }
 
       chain output {
@@ -51,6 +69,9 @@ let
 
         # Accept established and related connections (for replies)
         ct state { established, related } accept
+
+        # Allow new connections to Docker containers (docker-proxy to container)
+        oifname {"docker0", "br-*"} accept
 
         # Allow outgoing connections to VPN servers on specified ports
         ip daddr { ${vpnIps} } tcp dport { ${vpnPorts} } accept
