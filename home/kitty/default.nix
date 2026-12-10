@@ -56,10 +56,16 @@
     "ctrl+shift+e" = "show_scrollback";
 
     # Windows (aka panes) moving
-    "ctrl+shift+u" = "move_window up";
-    "ctrl+shift+d" = "move_window down";
+    "ctrl+shift+k" = "move_window up";
+    "ctrl+shift+j" = "move_window down";
     "ctrl+shift+h" = "move_window left";
     "ctrl+shift+l" = "move_window right";
+
+    # Windows (aka panes) resizing
+    "ctrl+left" = "resize_window narrower";
+    "ctrl+right" = "resize_window wider";
+    "ctrl+up" = "resize_window taller";
+    "ctrl+down" = "resize_window shorter 3";
 
     # Windows (aka panes) movements
     "ctrl+shift+;" = "neighboring_window up";
